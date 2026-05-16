@@ -55,13 +55,13 @@
     <!-- Estados de tarea (Spinner) -->
     <string-array name="estados_tarea">
         <item>pendiente</item>
-        <item>en proceso</item>
+        <item>en_proceso</item>
         <item>completada</item>
     </string-array>
 
     <!-- Estado labels para el ListView -->
     <string name="estado_pendiente">● Pendiente</string>
-    <string name="estado_en_proceso">● En proceso</string>
+    <string name="estado_en_proceso">● En_proceso</string>
     <string name="estado_completada">● Completada</string>
     <string name="estado_desconocido">● Desconocido</string>
     <string name="sin_descripcion">Sin descripción</string>

@@ -23,7 +23,7 @@ public class LoginActivity extends AppCompatActivity {
     private Button       btn_login, btn_ir_registro;
     private RequestQueue requestQueue;
 
-    private final String URL = "http://192.168.0.20:8080/tareas/login.php";
+    private final String URL = "http://192.168.1.22:8080/tareas/login.php";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {

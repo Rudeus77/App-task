@@ -27,7 +27,7 @@ public class EditarTareaActivity extends AppCompatActivity {
 
     private int idTarea;
 
-    private final String URL = "http://192.168.0.20:8080/tareas/tareas.php";
+    private final String URL = "http://192.168.1.22:8080/tareas/tareas.php";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {

@@ -22,7 +22,7 @@ public class RegistroActivity extends AppCompatActivity {
     private Button       btn_registrar, btn_ir_login;
     private RequestQueue requestQueue;
 
-    private final String URL = "http://192.168.0.20:8080/tareas/registro.php";
+    private final String URL = "http://192.168.1.22:8080/tareas/registro.php";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {

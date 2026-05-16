@@ -26,7 +26,10 @@ public class NuevaTareaActivity extends AppCompatActivity {
 
     private int idUsuario;
 
-    private final String URL = "http://192.168.0.20:8080/tareas/tareas.php";
+    // Array de valores reales que se envían al servidor
+    private String[] estadosValores;
+
+    private final String URL = "http://192.168.1.22:8080/tareas/tareas.php";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -43,12 +46,17 @@ public class NuevaTareaActivity extends AppCompatActivity {
 
         requestQueue = Volley.newRequestQueue(this);
 
+        // Cargar el array de valores reales
+        estadosValores = getResources().getStringArray(R.array.estados_tarea);
+
         btn_guardar.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
                 String titulo      = txt_titulo.getText().toString().trim();
                 String descripcion = txt_descripcion.getText().toString().trim();
-                String estado      = spinner_estado.getSelectedItem().toString();
+
+                // Obtener el valor real según la posición del Spinner
+                String estado = estadosValores[spinner_estado.getSelectedItemPosition()];
 
                 if (!titulo.isEmpty()) {
                     guardarTarea(titulo, descripcion, estado);

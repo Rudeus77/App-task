@@ -30,7 +30,7 @@ public class TareasActivity extends AppCompatActivity {
     private int    idUsuario;
     private String nombreUsuario;
 
-    private final String URL = "http://192.168.0.20:8080/tareas/tareas.php";
+    private final String URL = "http://192.168.1.22:8080/tareas/tareas.php";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
