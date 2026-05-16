@@ -1,0 +1,70 @@
+<resources>
+
+    <!-- App -->
+    <string name="app_name">TareasApp</string>
+
+    <!-- Login -->
+    <string name="titulo_login">Iniciar Sesión</string>
+    <string name="hint_usuario">Usuario</string>
+    <string name="hint_clave">Contraseña</string>
+    <string name="btn_ingresar">Ingresar</string>
+    <string name="btn_ir_registro">¿No tienes cuenta? Regístrate</string>
+    <string name="msg_login_campos">Completa todos los campos</string>
+    <string name="msg_login_cargando">Ingresando...</string>
+    <string name="msg_error_conexion">Error de conexión</string>
+
+    <!-- Registro -->
+    <string name="titulo_registro">Crear Cuenta</string>
+    <string name="hint_nombre">Nombre completo</string>
+    <string name="hint_correo">Correo electrónico</string>
+    <string name="btn_registrar">Registrarse</string>
+    <string name="btn_registrar_cargando">Registrando...</string>
+    <string name="btn_ir_login">¿Ya tienes cuenta? Inicia sesión</string>
+    <string name="msg_registro_campos">Completa todos los campos</string>
+
+    <!-- Tareas -->
+    <string name="titulo_tareas">Mis Tareas</string>
+    <string name="btn_cerrar_sesion">Salir</string>
+    <string name="btn_nueva_tarea">+ Nueva Tarea</string>
+    <string name="msg_error_cargar">Error al cargar tareas</string>
+
+    <!-- Nueva Tarea -->
+    <string name="titulo_nueva_tarea">Nueva Tarea</string>
+    <string name="hint_titulo_tarea">Título de la tarea</string>
+    <string name="hint_descripcion">Descripción (opcional)</string>
+    <string name="label_estado">Estado</string>
+    <string name="btn_guardar">Guardar Tarea</string>
+    <string name="btn_guardar_cargando">Guardando...</string>
+    <string name="btn_cancelar">Cancelar</string>
+    <string name="msg_titulo_obligatorio">El título es obligatorio</string>
+    <string name="msg_error_guardar">Error al guardar</string>
+
+    <!-- Editar Tarea -->
+    <string name="titulo_editar_tarea">Editar Tarea</string>
+    <string name="btn_actualizar">Actualizar Tarea</string>
+    <string name="btn_actualizar_cargando">Actualizando...</string>
+    <string name="btn_eliminar">Eliminar Tarea</string>
+    <string name="btn_eliminar_cargando">Eliminando...</string>
+    <string name="dialogo_titulo_eliminar">Eliminar tarea</string>
+    <string name="dialogo_mensaje_eliminar">¿Estás seguro de que deseas eliminar esta tarea?</string>
+    <string name="dialogo_confirmar">Eliminar</string>
+    <string name="dialogo_cancelar">Cancelar</string>
+    <string name="msg_error_actualizar">Error al actualizar</string>
+    <string name="msg_error_eliminar">Error al eliminar</string>
+
+    <!-- Estados de tarea (Spinner) -->
+    <string-array name="estados_tarea">
+        <item>pendiente</item>
+        <item>en proceso</item>
+        <item>completada</item>
+    </string-array>
+
+    <!-- Estado labels para el ListView -->
+    <string name="estado_pendiente">● Pendiente</string>
+    <string name="estado_en_proceso">● En proceso</string>
+    <string name="estado_completada">● Completada</string>
+    <string name="estado_desconocido">● Desconocido</string>
+    <string name="sin_descripcion">Sin descripción</string>
+    <string name="bienvenida">Hola, </string>
+
+</resources>
